@@ -8,26 +8,26 @@ const PortfolioSection = () => {
       {/* dotted background */}
       <div className="absolute inset-0 bg-[radial-gradient(#ffffff1a_1px,transparent_1px)] bg-[size:18px_18px]" />
 
-      <div className="relative max-w-7xl mx-auto px-6">
-        <div className="grid lg:grid-cols-[1fr_1.4fr] gap-10 items-center">
-          
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6">
+        <div className="grid gap-10 lg:grid-cols-[1fr_1.4fr] items-center">
+
           {/* LEFT TEXT */}
-          <div>
-            <h2 className="text-2xl md:text-3xl font-semibold leading-snug">
+          <div className="text-center lg:text-left">
+            <h2 className="text-2xl sm:text-3xl font-semibold leading-snug">
               Turning creatives into
             </h2>
 
-            <p className="mt-2 text-gray-400 text-lg max-w-sm">
+            <p className="mt-2 text-gray-400 text-base sm:text-lg max-w-sm mx-auto lg:mx-0">
               immersive experiences{" "}
               <span className="text-orange-500">through AI</span>
             </p>
           </div>
 
           {/* RIGHT IMAGES */}
-          <div className="flex gap-6 justify-start">
+          <div className="flex flex-col sm:flex-row gap-6 justify-center lg:justify-start">
             
             {/* IMAGE 1 */}
-            <div className="relative w-[220px] sm:w-[260px] lg:w-[280px] aspect-[4/5] rounded-xl overflow-hidden shadow-2xl">
+            <div className="w-[200px] sm:w-[240px] lg:w-[280px] aspect-[4/5] rounded-xl overflow-hidden shadow-2xl mx-auto sm:mx-0">
               <img
                 src={stawberry}
                 alt="Strawberry"
@@ -36,7 +36,7 @@ const PortfolioSection = () => {
             </div>
 
             {/* IMAGE 2 */}
-            <div className="relative w-[220px] sm:w-[260px] lg:w-[280px] aspect-[4/5] rounded-xl overflow-hidden shadow-2xl">
+            <div className="w-[200px] sm:w-[240px] lg:w-[280px] aspect-[4/5] rounded-xl overflow-hidden shadow-2xl mx-auto sm:mx-0">
               <img
                 src={caneberry}
                 alt="Cranberry"
